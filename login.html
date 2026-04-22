@@ -1,0 +1,83 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>MotorRiders | Login</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="auth-page services-reference-page">
+  <div class="top-accent-line"></div>
+  <div class="page-shell landing-shell">
+    <header class="site-header">
+      <a class="brand" href="index.html">
+        <span class="brand-mark" aria-hidden="true">
+          <svg viewBox="0 0 64 64" class="brand-icon" role="img">
+            <circle cx="18" cy="45" r="8"></circle>
+            <circle cx="48" cy="45" r="8"></circle>
+            <path d="M22 45h10l7-14h8"></path>
+            <path d="M28 31h9l-5 10"></path>
+            <path d="M26 31l-6-6h-7"></path>
+            <path d="M39 31l7 14"></path>
+          </svg>
+        </span>
+        <span>
+          <strong>MotorRiders</strong>
+          <small>Secure Authentication</small>
+        </span>
+      </a>
+      <nav class="site-nav">
+        <a class="nav-link" href="index.html">Landing</a>
+        <a class="nav-link active" href="login.html">Login</a>
+        <a class="nav-link" href="register.html">Register</a>
+        <a class="nav-link" href="dashboard.html">Dashboard</a>
+        <a class="nav-link" href="forgot-password.html">Forgot Password</a>
+        <button class="theme-toggle" type="button" data-theme-toggle aria-label="Toggle color theme">Dark Mode</button>
+      </nav>
+    </header>
+
+    <main class="landing-main screenshot-main">
+      <section class="reference-hero auth-hero-banner">
+        <div class="reference-hero-content">
+          <h1>Sign In To Continue</h1>
+          <p>Use your account credentials to access the dashboard and management pages.</p>
+        </div>
+      </section>
+
+      <section class="reference-services auth-services">
+        <div class="auth-reference-grid auth-single-grid">
+          <section class="auth-card screenshot-form-card">
+            <div class="card-heading">
+              <p class="eyebrow">Authentication</p>
+              <h2>Login</h2>
+              <p>Demo admin: admin@motorsys.app / admin123</p>
+            </div>
+
+            <form id="loginForm" class="form-stack">
+              <label class="field">
+                <span>Email address</span>
+                <input id="email" name="email" type="email" placeholder="admin@motorsys.app" autocomplete="email" required>
+              </label>
+
+              <label class="field">
+                <span>Password</span>
+                <div class="password-row">
+                  <input id="password" name="password" type="password" placeholder="Enter your password" autocomplete="current-password" required>
+                  <button class="password-toggle" type="button" data-toggle-password="#password">Show</button>
+                </div>
+              </label>
+
+              <button class="primary-btn" type="submit">Login</button>
+            </form>
+
+            <p class="auth-switch">Forgot your password? <a href="forgot-password.html">Reset it</a></p>
+            <p class="auth-switch">New here? <a href="register.html">Create an account</a></p>
+          </section>
+        </div>
+      </section>
+    </main>
+  </div>
+
+  <script src="js/app.js"></script>
+</body>
+</html>

@@ -1,0 +1,100 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>MotorRiders | Register</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="auth-page services-reference-page">
+  <div class="top-accent-line"></div>
+  <div class="page-shell landing-shell">
+    <header class="site-header">
+      <a class="brand" href="index.html">
+        <span class="brand-mark" aria-hidden="true">
+          <svg viewBox="0 0 64 64" class="brand-icon" role="img">
+            <circle cx="18" cy="45" r="8"></circle>
+            <circle cx="48" cy="45" r="8"></circle>
+            <path d="M22 45h10l7-14h8"></path>
+            <path d="M28 31h9l-5 10"></path>
+            <path d="M26 31l-6-6h-7"></path>
+            <path d="M39 31l7 14"></path>
+          </svg>
+        </span>
+        <span>
+          <strong>MotorRiders</strong>
+          <small>Account Registration</small>
+        </span>
+      </a>
+      <nav class="site-nav">
+        <a class="nav-link" href="index.html">Landing</a>
+        <a class="nav-link" href="login.html">Login</a>
+        <a class="nav-link active" href="register.html">Register</a>
+        <a class="nav-link" href="dashboard.html">Dashboard</a>
+        <a class="nav-link" href="forgot-password.html">Forgot Password</a>
+        <button class="theme-toggle" type="button" data-theme-toggle aria-label="Toggle color theme">Dark Mode</button>
+      </nav>
+    </header>
+
+    <main class="landing-main screenshot-main">
+      <section class="reference-hero auth-hero-banner">
+        <div class="reference-hero-content">
+          <h1>Create Your Account</h1>
+          <p>Register with validated fields and continue to login.</p>
+        </div>
+      </section>
+
+      <section class="reference-services auth-services">
+        <div class="auth-reference-grid auth-single-grid">
+          <section class="auth-card screenshot-form-card">
+            <div class="card-heading">
+              <p class="eyebrow">Registration</p>
+              <h2>Register</h2>
+              <p>Includes reusable text, email, password, date, and role fields.</p>
+            </div>
+
+            <form id="registerForm" class="form-stack">
+              <label class="field">
+                <span>Full name</span>
+                <input id="name" name="name" type="text" placeholder="Alex Nshimiyimana" autocomplete="name" required>
+              </label>
+
+              <label class="field">
+                <span>Email address</span>
+                <input id="email" name="email" type="email" placeholder="alex@example.com" autocomplete="email" required>
+              </label>
+
+              <label class="field">
+                <span>Password</span>
+                <div class="password-row">
+                  <input id="password" name="password" type="password" placeholder="Minimum 6 characters" autocomplete="new-password" required>
+                  <button class="password-toggle" type="button" data-toggle-password="#password">Show</button>
+                </div>
+              </label>
+
+              <label class="field">
+                <span>Date of birth</span>
+                <input id="dob" name="dob" type="date" required>
+              </label>
+
+              <label class="field">
+                <span>Role</span>
+                <select id="role" name="role" required>
+                  <option value="user">User</option>
+                  <option value="admin">Admin</option>
+                </select>
+              </label>
+
+              <button class="primary-btn" type="submit">Create account</button>
+            </form>
+
+            <p class="auth-switch">Already have an account? <a href="login.html">Login instead</a></p>
+          </section>
+        </div>
+      </section>
+    </main>
+  </div>
+
+  <script src="js/app.js"></script>
+</body>
+</html>
